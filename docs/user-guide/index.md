@@ -7,7 +7,7 @@ title: Overview
 
 ![Main Logo](/img/user-guide/logo/logo-3pslcca-light.png)
 
-> **Version:** 2026.04.1 | **Developed at:** Osdag, FOSSEE, IIT Bombay | **Supported by:** ConstructSteel, Ministry of Steel, INSDAG
+> **Version:** 2026.04.1 | **Developed at:** Osdag, FOSSEE, IIT Bombay | **Supported by:** Ministry of Steel, INSDAG
 
 ---
 
