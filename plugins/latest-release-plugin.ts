@@ -47,36 +47,44 @@ export default function latestReleasePlugin(_context: LoadContext): Plugin<Relea
       try {
         // Every release in this repo is currently tagged "prerelease", so
         // GET /releases/latest (which excludes prereleases) always 404s.
-        // Fetch the release list instead and take the newest entry.
+        // Fetch all releases and pick the newest one that has all required
+        // assets — some releases may be published without installer files
+        // attached yet, so we skip those rather than falling back immediately.
         const res = await fetch(
-          'https://api.github.com/repos/3psLCCA/3psLCCA-gui/releases?per_page=1',
+          'https://api.github.com/repos/3psLCCA/3psLCCA-gui/releases',
           {headers: {'User-Agent': '3psLCCA-docs-build', Accept: 'application/vnd.github+json'}},
         );
         if (!res.ok) {
           throw new Error(`GitHub API responded with ${res.status}`);
         }
         const releases = (await res.json()) as {tag_name: string; assets: GitHubAsset[]}[];
-        const data = releases[0];
-        if (!data) {
+        if (!releases.length) {
           throw new Error('No releases found');
         }
 
-        const windows = data.assets.find((a) => /Windows.*\.exe$/i.test(a.name));
-        const linux = data.assets.find((a) => /Linux.*\.sh$/i.test(a.name));
-        const conda = data.assets.find((a) => a.name.endsWith('.conda'));
+        for (const data of releases) {
+          const windows = data.assets.find((a) => /Windows.*\.exe$/i.test(a.name));
+          const linux = data.assets.find((a) => /Linux.*\.sh$/i.test(a.name));
+          const conda = data.assets.find((a) => a.name.endsWith('.conda'));
 
-        if (!windows || !linux || !conda) {
-          throw new Error('Latest release is missing an expected asset (Windows/Linux/Conda)');
+          if (!windows || !linux || !conda) {
+            console.warn(
+              `[latest-release-plugin] Skipping ${data.tag_name} — missing expected assets (Windows/Linux/Conda).`,
+            );
+            continue;
+          }
+
+          return {
+            tag: data.tag_name,
+            assets: {
+              windows: {url: windows.browser_download_url, size: windows.size},
+              linux: {url: linux.browser_download_url, size: linux.size},
+              conda: {url: conda.browser_download_url, size: conda.size},
+            },
+          };
         }
 
-        return {
-          tag: data.tag_name,
-          assets: {
-            windows: {url: windows.browser_download_url, size: windows.size},
-            linux: {url: linux.browser_download_url, size: linux.size},
-            conda: {url: conda.browser_download_url, size: conda.size},
-          },
-        };
+        throw new Error('None of the recent releases have the expected assets (Windows/Linux/Conda)');
       } catch (err) {
         console.warn(
           `[latest-release-plugin] Could not fetch the latest release, falling back to pinned ${FALLBACK.tag}:`,
