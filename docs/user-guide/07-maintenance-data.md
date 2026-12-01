@@ -23,7 +23,7 @@ The form is organised into four sections on a single scrollable page:
 Major Works appears in the UI as two consecutive section headers: **Major Inspection** and **Major Repair**.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/01_maintenance_data_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/01_maintenance_data_overview.png`]* */}
 
 ---
 
@@ -70,7 +70,7 @@ Section **Periodic Maintenance** defines recurring upkeep beyond routine inspect
 | Periodic Maintenance related Carbon Emissions | Environmental - use stage |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/02_periodic_carbon_basis.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/02_periodic_carbon_basis.png`]* */}
 
 ---
 
@@ -106,7 +106,7 @@ Major Works covers **major inspection** and **major repair** activities. The UI 
 | Road User Costs during Major Repairs | Social - use stage |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/03_major_works.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/03_major_works.png`]* */}
 
 ---
 
@@ -131,7 +131,7 @@ Section **Bearings & Expansion Joints** defines replacement of bearings and expa
 | Road User Costs during Replacement of Bearings and Expansion joints | Social - use stage |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/04_bearings_expansion_joints.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/04_bearings_expansion_joints.png`]* */}
 
 ---
 
@@ -163,7 +163,7 @@ Fields on other pages (for example Demolition Data) are not modified - keys with
 > These defaults are starting points for Indian public-infrastructure style bridge studies. Replace them with project-specific or agency-approved values before final reporting.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/05_after_load_suggested.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/05_after_load_suggested.png`]* */}
 
 ---
 
@@ -230,7 +230,7 @@ Values outside typical ranges trigger an **orange warning border** and a verific
 | Bearing & Expansion Joint Replacement Duration | 1–365 days | Replacement Duration seems unusual - expected between 1 and 365 days |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partF/06_validation_warning.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partF/06_validation_warning.png`]* */}
 
 ---
 

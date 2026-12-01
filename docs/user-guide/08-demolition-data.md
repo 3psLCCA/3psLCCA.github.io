@@ -16,7 +16,7 @@ Click **Demolition Data** in the left navigation menu. The page contains:
 - Action buttons: **Load Suggested Values** and **Clear All**
 
 
-*[TODO - screenshot not yet available: `documentation_images/partG/01_demolition_data_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partG/01_demolition_data_overview.png`]* */}
 
 ---
 
@@ -57,7 +57,7 @@ Click **Load Suggested Values** to fill all three fields with built-in defaults.
 > These defaults are starting points for typical bridge demolitions. Replace them with project-specific values before final reporting.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partG/02_after_load_suggested.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partG/02_after_load_suggested.png`]* */}
 
 ---
 

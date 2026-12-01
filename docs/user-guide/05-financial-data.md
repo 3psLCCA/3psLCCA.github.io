@@ -17,7 +17,7 @@ Click **Financial Data** in the left navigation menu. The page contains:
 - Action buttons: **Load Suggested Values** and **Clear All**
 
 
-*[TODO - screenshot not yet available: `documentation_images/partD/01_financial_data_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partD/01_financial_data_overview.png`]* */}
 
 ---
 
@@ -73,7 +73,7 @@ Click **Load Suggested Values** to fill the numeric fields with built-in default
 After loading, the page marks data as changed and autosaves to the project when the project is saved.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partD/02_after_load_suggested.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partD/02_after_load_suggested.png`]* */}
 
 ---
 
@@ -119,7 +119,7 @@ Values above typical public-infrastructure ranges trigger an **orange warning bo
 **Investment Ratio** has no high-range warning rule. Valid range is enforced by the control: 0.0000–1.0000.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partD/03_validation_warning.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partD/03_validation_warning.png`]* */}
 
 ---
 

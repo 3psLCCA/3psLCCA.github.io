@@ -11,8 +11,8 @@ import DownloadCards from '@site/src/components/DownloadCards';
 
 # Getting Started
 
-This page covers installing and launching the 3psLCCA desktop application. A web application
-is [TODO].
+This page covers installing and launching the 3psLCCA desktop application.
+{/* A web application is [TODO]. */}
 
 ## Download
 

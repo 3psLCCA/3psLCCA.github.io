@@ -26,10 +26,10 @@ On page display, the app reads **Project Country** from General Information:
 The active mode is stored in the project as `mode` (`INDIA` or `GLOBAL`).
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/01_calculation_mode_india.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/01_calculation_mode_india.png`]* */}
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/02_calculation_mode_global.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/02_calculation_mode_global.png`]* */}
 
 ### E.1.2 GLOBAL mode validation
 
@@ -73,7 +73,7 @@ Checkbox below the vehicle table: **Force free-flow conditions off-peak**.
 - Stored as `force_free_flow_off_peak`
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/03_vehicle_traffic_table.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/03_vehicle_traffic_table.png`]* */}
 
 ### E.2.3 Validation rules (vehicle table)
 
@@ -126,7 +126,7 @@ Selecting a lane type auto-fills **Carriageway Width** and **Hourly Capacity** f
 The selected display name is stored internally as an IRC **code** (e.g. `2L` for Two Lane (Two Way)).
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/04_alternate_road_autofill.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/04_alternate_road_autofill.png`]* */}
 
 ### E.3.3 Validation rules
 
@@ -167,7 +167,7 @@ When total ADT > 0:
 | Minor + Major + Fatal ≠ 100% (tolerance 1×10⁻⁴) | Error: `Accident severity must sum to 100% - currently X.X%` |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/05_accident_severity.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/05_accident_severity.png`]* */}
 
 ---
 
@@ -211,7 +211,7 @@ Section **Road Parameters** describes operating conditions on the alternate/deto
 
 > **Road Rise**, **Road Fall**, and **Crash Rate** are required. A value still at the spin-box minimum (0) is treated as unset for required fields with default 0.
  
- *[TODO - screenshot not yet available: `documentation_images/partE/06_road_parameters.png`]*
+ {/* *[TODO - screenshot not yet available: `documentation_images/partE/06_road_parameters.png`]* */}
 ---
 
 ## E.6 Traffic Flow and Peak Hour Distribution
@@ -257,7 +257,7 @@ Applied when total ADT > 0 and **Number of Peak Hours** > 0:
 Peak values are stored as fractions (e.g. 10% → `0.1` under `peak_hour_1`, `peak_hour_2`, …).
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/06_peak_hour_distribution.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/06_peak_hour_distribution.png`]* */}
 
 ---
 
@@ -324,7 +324,7 @@ WPI validation runs **regardless of vehicle ADT**.
 | Any unchecked column has any vehicle row = 0 | Error: `WPI value cannot be zero: <Group / Label> (<Vehicle>)` |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/07_wpi_table.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/07_wpi_table.png`]* */}
 
 ---
 
@@ -358,7 +358,7 @@ Click **Validate this page** to run the same checks as **Calculate** for this pa
 | Warnings | Orange ⚠ lines with message text |
 
 
-*[TODO - screenshot not yet available: `documentation_images/partE/08_validate_page.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partE/08_validate_page.png`]* */}
 
 ---
 

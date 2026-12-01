@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import {useState} from 'react';
 import Link from '@docusaurus/Link';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import {useColorMode} from '@docusaurus/theme-common';
@@ -39,31 +40,33 @@ function formatSize(bytes: number): string {
 
 function useDownloads() {
   const release = usePluginData('latest-release-plugin') as ReleaseData;
+  const {windows, linux, conda} = release.assets;
   return {
     tag: release.tag,
+    // Packages missing from the release are left out so their cards are hidden.
     downloads: [
-      {
+      windows && {
         key: 'windows' as const,
         label: 'Windows',
-        detail: `.exe installer · ~${formatSize(release.assets.windows.size)}`,
-        href: release.assets.windows.url,
+        detail: `.exe installer · ~${formatSize(windows.size)}`,
+        href: windows.url,
         icon: '/img/platforms/windows.svg',
       },
-      {
+      linux && {
         key: 'linux' as const,
         label: 'Linux',
-        detail: `.sh installer · ~${formatSize(release.assets.linux.size)}`,
-        href: release.assets.linux.url,
+        detail: `.sh installer · ~${formatSize(linux.size)}`,
+        href: linux.url,
         icon: '/img/platforms/linux.svg',
       },
-      {
+      conda && {
         key: 'other' as const,
         label: 'Conda (all platforms)',
-        detail: `.conda package · ~${formatSize(release.assets.conda.size)}`,
-        href: release.assets.conda.url,
+        detail: `.conda package · ~${formatSize(conda.size)}`,
+        href: conda.url,
         icon: '/img/platforms/anaconda.svg',
       },
-    ],
+    ].filter((d): d is NonNullable<typeof d> => !!d),
   };
 }
 
@@ -114,7 +117,8 @@ const INSTALL_INSTRUCTIONS: Record<DetectedPlatform, ReactNode> = {
   other: (
     <>
       With Miniconda installed, install the downloaded <code>.conda</code>{' '}
-      package locally - <Todo>exact install command</Todo>
+      package locally.
+      {/* - <Todo>exact install command</Todo> */}
     </>
   ),
   android: (
@@ -143,7 +147,7 @@ function Todo({children}: {children?: ReactNode}) {
       size="small"
       variant="outlined"
       color="warning"
-      label={`[TODO${children ? ` - ${children}` : ''}]`}
+      label={<>[TODO{children && <> - {children}</>}]</>}
       sx={{
         fontFamily: 'var(--ifm-font-family-monospace)',
         fontWeight: 600,
@@ -177,6 +181,12 @@ function Section({
   surface?: boolean;
   children: ReactNode;
 }) {
+  // MUI's Box doesn't register its id with Docusaurus's broken-anchor
+  // checker, so links like /#download would be reported as broken.
+  const brokenLinks = useBrokenLinks();
+  if (id) {
+    brokenLinks.collectAnchor(id);
+  }
   return (
     <Box
       id={id}
@@ -738,11 +748,13 @@ function ContributingSection() {
         <InfoRow question="Submitting fixes or features">
           Fork the relevant repository, make your changes on a branch, and open a pull request.
         </InfoRow>
+        {/* Hidden until a CONTRIBUTING.md is published.
         <InfoRow question="Contribution guidelines">
           <Todo>
             no <code>CONTRIBUTING.md</code> published yet
           </Todo>
         </InfoRow>
+        */}
       </InfoList>
     </Section>
   );
@@ -847,8 +859,8 @@ function NoJsFallback() {
             </li>
             <li>
               Conda (all platforms) - with Miniconda installed, install the
-              downloaded <code>.conda</code> package locally [TODO - exact
-              install command]
+              downloaded <code>.conda</code> package locally
+              {/* [TODO - exact install command] */}
             </li>
             <li>Windows or Linux (64-bit)</li>
             <li>Conda package requires Python 3.10–3.12 and Miniconda</li>
@@ -861,6 +873,7 @@ function NoJsFallback() {
           </ul>
         </section>
 
+        {/* Hidden until licensing terms are finalized.
         <section className="margin-bottom--lg">
           <h2>License and Cost</h2>
           <ul>
@@ -873,6 +886,7 @@ function NoJsFallback() {
             <li>Commercial use: [TODO - depends on the license above]</li>
           </ul>
         </section>
+        */}
 
         <section className="margin-bottom--lg">
           <h2>Community and Help</h2>
@@ -883,7 +897,7 @@ function NoJsFallback() {
                 GitHub Issues
               </a>
             </li>
-            <li>Chat room / forum / mailing list: [TODO - none set up yet]</li>
+            {/* <li>Chat room / forum / mailing list: [TODO - none set up yet]</li> */}
           </ul>
         </section>
 
@@ -903,10 +917,12 @@ function NoJsFallback() {
               Submitting fixes: fork the relevant repository, make your
               changes on a branch, and open a pull request.
             </li>
+            {/* Hidden until a CONTRIBUTING.md is published.
             <li>
               Contribution guidelines: [TODO - no <code>CONTRIBUTING.md</code>{' '}
               published yet]
             </li>
+            */}
           </ul>
         </section>
       </main>
@@ -942,7 +958,8 @@ function HomeContent() {
           <AboutSection />
           <DownloadSection />
           <PublicationsSection />
-          <LicenseSection />
+          {/* Hidden until licensing terms are finalized. */}
+          {/* <LicenseSection /> */}
           <CommunitySection />
           <ContributingSection />
         </main>

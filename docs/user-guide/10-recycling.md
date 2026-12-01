@@ -16,7 +16,7 @@ Click **Recycling** in the left navigation menu. The page contains:
 - Excluded from Recyclability table
 
 
-*[TODO - screenshot not yet available: `documentation_images/partI/01_recycling_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partI/01_recycling_overview.png`]* */}
 
 ---
 
@@ -59,7 +59,7 @@ Click the **edit** icon next to a material to open the Material Dialog, where yo
 Click the **exclude** icon to remove a material from the calculation; click **include** to add it back.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partI/02_recycling_tables.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partI/02_recycling_tables.png`]* */}
 
 ---
 

@@ -15,7 +15,7 @@ Click **Results** in the left navigation menu. The page contains:
 - Report generation (once calculated)
 
 
-*[TODO - screenshot not yet available: `documentation_images/partJ/01_results_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partJ/01_results_overview.png`]* */}
 
 ---
 
@@ -34,7 +34,7 @@ If validation passes (no errors), click **Run the Life Cycle Cost (LCC) analysis
 - Total LCC
 
 
-*[TODO - screenshot not yet available: `documentation_images/partJ/02_calculation_running.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partJ/02_calculation_running.png`]* */}
 
 ---
 
@@ -49,7 +49,7 @@ Results are displayed as:
 - Detailed tables for each cost category
 
 
-*[TODO - screenshot not yet available: `documentation_images/partJ/03_results_display.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partJ/03_results_display.png`]* */}
 
 ---
 
@@ -66,7 +66,7 @@ The dialog contains:
 - "Generate PDF" button to proceed with PDF creation
 
 
-*[TODO - screenshot not yet available: `documentation_images/partJ/05_report_section_dialog.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partJ/05_report_section_dialog.png`]* */}
 
 ### J.4.2 Final PDF Generation
 
@@ -78,7 +78,7 @@ After selecting the desired sections, click **Generate PDF**. A file browser ope
 - Conclusion
 
 
-*[TODO - screenshot not yet available: `documentation_images/partJ/04_pdf_report.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partJ/04_pdf_report.png`]* */}
 
 ---
 

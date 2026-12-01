@@ -151,14 +151,14 @@ The Compare view places two or more projects side by side, showing a breakdown o
 Click **Compare** in the sidebar.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partA/08_compare_empty.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partA/08_compare_empty.png`]* */}
 
 ### A.5.2 Loading Projects and Reading the Comparison Table
 
 Add projects using the selector at the top of the Compare view. The table populates once at least two calculated projects are loaded.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partA/09_compare_loaded.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partA/09_compare_loaded.png`]* */}
 
 Each column in the table corresponds to one project. Each row is a cost category. The **Total Life Cycle Cost** row at the bottom is the single number used to compare alternatives.
 

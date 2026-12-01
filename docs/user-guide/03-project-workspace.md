@@ -12,14 +12,14 @@ After creating or opening a project, the project workspace opens. This is the ma
 The workspace follows a consistent three-zone layout that persists across all data entry pages.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partB/01_workspace_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partB/01_workspace_overview.png`]* */}
 
 ### B.1.1 Left Navigation Menu
 
 The left sidebar provides access to all project data sections.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partB/02_left_navigation.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partB/02_left_navigation.png`]* */}
 
 | Menu Item | Purpose | Sub-pages |
 |-----------|---------|-----------|
@@ -41,7 +41,7 @@ The left sidebar provides access to all project data sections.
 The top bar shows project identification and primary action buttons.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partB/03_project_header.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partB/03_project_header.png`]* */}
 
 | Element | Description |
 |---------|-------------|
@@ -58,7 +58,7 @@ The top bar shows project identification and primary action buttons.
 Click **General Information** in the left navigation menu. This page captures project metadata and agency details.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partB/04_general_info_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partB/04_general_info_overview.png`]* */}
 
 ### B.2.1 Project Information
 
@@ -112,7 +112,7 @@ These fields are set at project creation and **cannot be changed**.
 Click **Bridge Data** in the left navigation menu. This page captures the technical specifications and physical characteristics of the bridge.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partB/05_bridge_data_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partB/05_bridge_data_overview.png`]* */}
 
 ### B.3.1 Bridge Identification
 

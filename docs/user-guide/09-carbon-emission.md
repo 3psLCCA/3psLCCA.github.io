@@ -17,7 +17,7 @@ Click **Carbon Emission** in the left navigation menu. The page contains five ta
 - Traffic Rerouting Emissions
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/01_carbon_emission_overview.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/01_carbon_emission_overview.png`]* */}
 
 ---
 
@@ -34,7 +34,7 @@ This mode uses country-level SCC estimates from the paper "Country-level social 
 This mode allows you to enter a custom SCC value manually.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/02_social_cost_of_carbon.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/02_social_cost_of_carbon.png`]* */}
 
 ---
 
@@ -64,7 +64,7 @@ Click the **edit** icon next to a material to open the Material Dialog and modif
 Click the **exclude** icon to remove a material from the calculation; click **include** to add it back.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/03_material_emissions.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/03_material_emissions.png`]* */}
 
 ---
 
@@ -81,12 +81,12 @@ Click **+ Add Delivery** to open the Transportation Dialog, where you can:
 - Enter route details (origin, distance in km)
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/04_transportation_emissions.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/04_transportation_emissions.png`]* */}
 
 ### H.4.2 Add Delivery Dialog
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/05_add_delivery_dialog.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/05_add_delivery_dialog.png`]* */}
 
  
 
@@ -118,7 +118,7 @@ This mode allows you to enter total electricity and fuel consumption directly:
 - Fuel: consumption/day, number of days, EF
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/05_machinery_emissions.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/05_machinery_emissions.png`]* */}
 
 ---
 
@@ -142,7 +142,7 @@ Click **Load Default Factors** to use default emission factors.
 This mode lets you enter a single total daily emission value.
 
 
-*[TODO - screenshot not yet available: `documentation_images/partH/06_traffic_diversion_emissions.png`]*
+{/* *[TODO - screenshot not yet available: `documentation_images/partH/06_traffic_diversion_emissions.png`]* */}
 
 ---
 

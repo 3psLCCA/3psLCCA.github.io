@@ -9,11 +9,13 @@ Answers to common questions about installing, licensing, and getting support for
 
 ---
 
+{/* Hidden until licensing terms are finalized.
 ### Is 3psLCCA free to use?
 
 [TODO - confirm final licensing terms].
 
 ---
+*/}
 
 ### Which platforms are supported?
 

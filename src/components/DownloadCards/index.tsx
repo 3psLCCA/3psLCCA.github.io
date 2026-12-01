@@ -29,7 +29,8 @@ const CARDS: {platform: Platform; label: string; detail: string; icon: string}[]
 export default function DownloadCards(): ReactNode {
   const release = usePluginData('latest-release-plugin') as ReleaseData;
   const detected = usePlatform();
-  const recommendedPlatform = CARDS.find(
+  const cards = CARDS.filter((card) => release.assets[card.platform]);
+  const recommendedPlatform = cards.find(
     (card) => DETECTED_MATCH[card.platform] === detected,
   )?.platform;
   const [selected, setSelected] = useState<Platform | null>(null);
@@ -37,8 +38,8 @@ export default function DownloadCards(): ReactNode {
 
   return (
     <div className={styles.grid}>
-      {CARDS.map((card) => {
-        const asset = release.assets[card.platform];
+      {cards.map((card) => {
+        const asset = release.assets[card.platform]!;
         const recommended = DETECTED_MATCH[card.platform] === detected;
         const isSelected = active === card.platform;
         return (
